@@ -13,21 +13,7 @@
     "languages": [
       "zh"
     ],
-    "fallbacks": [
-      {
-        "provider": "deepseek",
-        "model": "deepseek-chat",
-        "api_key_env": "DEEPSEEK_API_KEY",
-        "temperature": 0.3,
-        "max_tokens": 16384,
-        "throttle_sec": 0,
-        "analysis_concurrency": 1,
-        "enrichment_concurrency": 1,
-        "languages": [
-          "zh"
-        ]
-      }
-    ]
+    "fallbacks": []
   },
   "sources": {
     "github": [
